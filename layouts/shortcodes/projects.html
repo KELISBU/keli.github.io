@@ -4,7 +4,11 @@
     <div class="pub-item">
       <div class="pub-thumb">
         {{- if .image }}
+          {{- if .imageLink }}
+          <a href="{{ .imageLink }}" target="_blank" rel="noopener" aria-label="Project page for {{ .title }}">
+          {{- end }}
           <img src="{{ .image }}" alt="thumbnail">
+          {{- if .imageLink }}</a>{{ end }}
         {{- end }}
       </div>
 

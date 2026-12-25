@@ -159,6 +159,7 @@ a:hover{ text-decoration:underline; }
   margin-top: 4px;
   font-size: 14px;
   font-style: italic;
+  font-weight: 700;
   opacity: 0.75;
 }
 
