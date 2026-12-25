@@ -1,7 +1,6 @@
 - title: "NACrash: A Densely Annotated North American Crash Video Dataset and Benchmark for Multimodal Large Language Models"
   subtitle: "Kaidi Liang, <b><u>Ke Li</u></b>, Debojyoti Biswas, Yuxin Ding, Xianbiao Hu, and Ruwen Qin"
   image: "/img/NACrash.png"
-  imageLink: "https://liangkd.github.io/NACrash/"
   year: "WACV 2027"
   links:
     - name: "PAGE"

@@ -4,11 +4,18 @@
     <div class="pub-item">
       <div class="pub-thumb">
         {{- if .image }}
-          {{- if .imageLink }}
-          <a href="{{ .imageLink }}" target="_blank" rel="noopener" aria-label="Project page for {{ .title }}">
+          {{- $publication := . }}
+          {{- $links := where (.links | default (slice)) "url" "ne" "" }}
+          {{- $pages := where $links "name" "PAGE" }}
+          {{- $code := where $links "name" "CODE" }}
+          {{- with or $pages $code }}
+            {{- $link := index . 0 }}
+            <a href="{{ $link.url }}" target="_blank" rel="noopener" aria-label="{{ $link.name | title }} for {{ $publication.title }}">
+              <img src="{{ $publication.image }}" alt="thumbnail">
+            </a>
+          {{- else }}
+            <img src="{{ $publication.image }}" alt="thumbnail">
           {{- end }}
-          <img src="{{ .image }}" alt="thumbnail">
-          {{- if .imageLink }}</a>{{ end }}
         {{- end }}
       </div>
 
