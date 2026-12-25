@@ -1,3 +1,14 @@
+- title: "NACrash: A Densely Annotated North American Crash Video Dataset and Benchmark for Multimodal Large Language Models"
+  subtitle: "Kaidi Liang, <b><u>Ke Li</u></b>, Debojyoti Biswas, Yuxin Ding, Xianbiao Hu, and Ruwen Qin"
+  year: "WACV 2027"
+  links:
+    - name: "PAGE"
+      url: "https://liangkd.github.io/NACrash/"
+    - name: "CODE"
+      url: "https://github.com/Liangkd/NACrash"
+    - name: "DATASET"
+      url: "https://huggingface.co/datasets/KDliang/NACrash"
+
 - title: "CCFM: Collision-Constrained Flow Matching for Safety-Critical Scenario Generation"
   subtitle: "<b><u>Ke Li</u></b>,Kaidi Liang, Yuxin Ding, Debojyoti Biswas, Xianbiao Hu, and Ruwen Qin"
   image: "/img/CCFM.png"
